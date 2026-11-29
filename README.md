@@ -61,9 +61,11 @@ Returns the favicon embedded in the binary.
 
 ## Examples
 
-| Default | Filled | Outlined |
-| --- | --- | --- |
-| ![Default blob](https://blobcdn.com/blob.svg?seed=hello&size=128) | ![Red blob](https://blobcdn.com/blob.svg?seed=blobcdn&size=128&fill=ff4d6d&extraPoints=6) | ![Outlined blob](https://blobcdn.com/blob.svg?seed=42&size=128&fill=ffd166&stroke=333333&strokeWidth=4) |
+| Example | URL |
+| --- | --- |
+| ![Default blob](https://blobcdn.com/blob.svg?seed=hello&size=128) | `https://blobcdn.com/blob.svg?seed=hello&size=128` |
+| ![Red blob](https://blobcdn.com/blob.svg?seed=blobcdn&size=128&fill=ff4d6d&extraPoints=6) | `https://blobcdn.com/blob.svg?seed=blobcdn&size=128&fill=ff4d6d&extraPoints=6` |
+| ![Outlined blob](https://blobcdn.com/blob.svg?seed=42&size=128&fill=ffd166&stroke=333333&strokeWidth=4) | `https://blobcdn.com/blob.svg?seed=42&size=128&fill=ffd166&stroke=333333&strokeWidth=4` |
 
 ## Development
 
