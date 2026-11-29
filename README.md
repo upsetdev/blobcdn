@@ -59,9 +59,9 @@ The `Blob-Path` response header holds a URL that reproduces that blob. `Blob-Ver
 
 | Example | URL |
 | --- | --- |
-| ![Default blob](https://blobcdn.com/blob.svg?seed=hello&size=128) | `https://blobcdn.com/blob.svg?seed=hello&size=128` |
-| ![Red blob](https://blobcdn.com/blob.svg?seed=blobcdn&size=128&fill=ff4d6d&extraPoints=6) | `https://blobcdn.com/blob.svg?seed=blobcdn&size=128&fill=ff4d6d&extraPoints=6` |
-| ![Outlined blob](https://blobcdn.com/blob.svg?seed=42&size=128&fill=ffd166&stroke=333333&strokeWidth=4) | `https://blobcdn.com/blob.svg?seed=42&size=128&fill=ffd166&stroke=333333&strokeWidth=4` |
+| <img src="https://blobcdn.com/blob.svg?seed=hello&size=128" width="128" alt="Default blob"> | `https://blobcdn.com/blob.svg?seed=hello` |
+| <img src="https://blobcdn.com/blob.svg?seed=blobcdn&size=128&fill=ff4d6d&extraPoints=6" width="128" alt="Red blob"> | `https://blobcdn.com/blob.svg?seed=blobcdn&fill=ff4d6d&extraPoints=6` |
+| <img src="https://blobcdn.com/blob.svg?seed=42&size=128&fill=ffd166&stroke=333333&strokeWidth=4" width="128" alt="Outlined blob"> | `https://blobcdn.com/blob.svg?seed=42&fill=ffd166&stroke=333333&strokeWidth=4` |
 
 ## Development
 
