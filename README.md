@@ -48,7 +48,7 @@ Returns an SVG blob. All query parameters are optional.
 | `strokeWidth` | `0`          | Stroke width in pixels.                      |
 
 ```sh
-curl 'http://localhost:3000/blob.svg?seed=hello&size=128&fill=ff0000' -o blob.svg
+curl 'http://localhost:3000/blob.svg?seed=hello&size=128&fill=ff0000'
 ```
 
 The `Blob-Path` response header holds a URL that reproduces that blob. `Blob-Version` is `1.0-dev`, or `<hostname>-<POP_ID>` when `POP_ID` is set.
