@@ -1,6 +1,6 @@
 # BlobCDN
 
-BlobCDN is a Go HTTP service that generates random SVG blobs. Point an `<img>` at a URL, or use the API to build your own.
+Random SVG blob images you can embed with a single URL.
 
 [![Deploy with Pyo](https://pyo.dev/badge/deploy-dark.svg)](https://pyo.dev/deploy?repo=https://github.com/upsetdev/blobcdn)
 
