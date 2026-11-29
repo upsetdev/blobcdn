@@ -57,11 +57,32 @@ The `Blob-Path` response header holds a URL that reproduces that blob. `Blob-Ver
 
 ## Examples
 
-| Example | URL |
-| --- | --- |
-| <img src="https://blobcdn.com/blob.svg?seed=hello&size=128" width="128" alt="Default blob"> | `https://blobcdn.com/blob.svg?seed=hello` |
-| <img src="https://blobcdn.com/blob.svg?seed=blobcdn&size=128&fill=ff4d6d&extraPoints=6" width="128" alt="Red blob"> | `https://blobcdn.com/blob.svg?seed=blobcdn&fill=ff4d6d&extraPoints=6` |
-| <img src="https://blobcdn.com/blob.svg?seed=42&size=128&fill=ffd166&stroke=333333&strokeWidth=4" width="128" alt="Outlined blob"> | `https://blobcdn.com/blob.svg?seed=42&fill=ffd166&stroke=333333&strokeWidth=4` |
+<table>
+<colgroup>
+<col width="25%">
+<col width="75%">
+</colgroup>
+<thead>
+<tr>
+<th>Example</th>
+<th>URL</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td width="25%"><img src="https://blobcdn.com/blob.svg?seed=hello&size=128" width="128" alt="Default blob"></td>
+<td width="75%"><code>https://blobcdn.com/blob.svg?seed=hello</code></td>
+</tr>
+<tr>
+<td width="25%"><img src="https://blobcdn.com/blob.svg?seed=blobcdn&size=128&fill=ff4d6d&extraPoints=6" width="128" alt="Red blob"></td>
+<td width="75%"><code>https://blobcdn.com/blob.svg?seed=blobcdn&fill=ff4d6d&extraPoints=6</code></td>
+</tr>
+<tr>
+<td width="25%"><img src="https://blobcdn.com/blob.svg?seed=42&size=128&fill=ffd166&stroke=333333&strokeWidth=4" width="128" alt="Outlined blob"></td>
+<td width="75%"><code>https://blobcdn.com/blob.svg?seed=42&fill=ffd166&stroke=333333&strokeWidth=4</code></td>
+</tr>
+</tbody>
+</table>
 
 ## Development
 
