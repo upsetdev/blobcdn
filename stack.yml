@@ -1,0 +1,35 @@
+version: '3.8'
+
+services:
+  blobcdn:
+    image: ghcr.io/upsetdev/blobcdn:latest
+    networks:
+      - traefik-public
+    deploy:
+      replicas: 2
+      labels:
+        - traefik.enable=true
+        - traefik.http.routers.blobcdn.rule=Host(`blobcdn.com`)
+        - traefik.http.routers.blobcdn.entrypoints=web
+        - traefik.http.services.blobcdn.loadbalancer.server.port=3000
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 256M
+      update_config:
+        parallelism: 1
+        delay: 10s
+        order: start-first
+        failure_action: rollback
+      rollback_config:
+        parallelism: 1
+        delay: 5s
+      restart_policy:
+        condition: on-failure
+        delay: 5s
+        max_attempts: 3
+        window: 120s
+
+networks:
+  traefik-public:
+    external: true

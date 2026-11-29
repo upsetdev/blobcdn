@@ -1,0 +1,949 @@
+{
+ "primed": "/blob.svg?seed=1&fill=fff",
+ "hostname": "asus",
+ "env": {
+  "POP_ID": ""
+ },
+ "results": [
+  {
+   "method": "GET",
+   "target": "/blob.svg",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3ae-tIoYCMuHcoa635iqMiPVZzGNK+I\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=0.5483488442841917&extraPoints=4&randomness=6&size=256&fill=1b7082&stroke=none&strokeWidth=0",
+    "content-length": "942"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#1b7082\" d=\"M128,228.23188414797187C156.21110178066584,226.18042237469217,175.4841355258573,201.9826208257919,191.78096136427064,178.86361940534258C206.53037370931878,157.93980955813862,217.58731963968089,133.8084168296748,212.2018390979754,108.78147969423773C206.7410148130299,83.40441166314241,186.80349178128213,65.48022577089819,164.5180054931991,52.16958023322596C138.53651571697782,36.65139065991313,108.80072659989281,18.444104406679877,81.00941414368782,30.42304303189833C52.4864546192365,42.71734478865853,42.54920766438387,76.66338227030596,36.854458572038695,107.19662494931075C31.50732318069757,135.86608516499848,33.876382935890405,165.77348304644048,51.42012435379681,189.07041295177072C69.56572006436558,213.16656560756093,97.91510190235644,230.41960509840382,128,228.23188414797187\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed=1",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3ae-c36evYspVDBZYjyImPMtN9yVlV0\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=1&extraPoints=4&randomness=6&size=256&fill=c8ef64&stroke=none&strokeWidth=0",
+    "content-length": "942"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#c8ef64\" d=\"M128,219.15489901602268C157.48093417615408,220.44875744603502,188.49769483309768,213.97961962715073,207.40969241019275,191.32711651646574C226.74674608547767,168.1654876750265,226.935079199745,136.3101643275003,222.0185809811606,106.54087241962824C216.57547351007187,73.5829727136431,208.49898564465985,37.687849020258206,179.3431561411245,21.38483770540067C148.6500360610737,4.222222459188142,109.50996593543138,8.839056036562326,79.21022472412285,26.686987705685098C51.52946142274875,42.992221750644475,39.05067203992587,74.86180565132912,34.55486183167834,106.67175699959463C30.570862139450593,134.86041054835476,38.682964161718346,162.822291440402,56.87481068400429,184.72044575872962C74.58368955866244,206.03723522959345,100.31365963544408,217.93980166996073,128,219.15489901602268\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed=1&fill=ff0000",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3ae-Ev1C4GhO8jHTxMcuhcAd7vGqfJ8\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=1&extraPoints=4&randomness=6&size=256&fill=ff0000&stroke=none&strokeWidth=0",
+    "content-length": "942"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#ff0000\" d=\"M128,219.15489901602268C157.48093417615408,220.44875744603502,188.49769483309768,213.97961962715073,207.40969241019275,191.32711651646574C226.74674608547767,168.1654876750265,226.935079199745,136.3101643275003,222.0185809811606,106.54087241962824C216.57547351007187,73.5829727136431,208.49898564465985,37.687849020258206,179.3431561411245,21.38483770540067C148.6500360610737,4.222222459188142,109.50996593543138,8.839056036562326,79.21022472412285,26.686987705685098C51.52946142274875,42.992221750644475,39.05067203992587,74.86180565132912,34.55486183167834,106.67175699959463C30.570862139450593,134.86041054835476,38.682964161718346,162.822291440402,56.87481068400429,184.72044575872962C74.58368955866244,206.03723522959345,100.31365963544408,217.93980166996073,128,219.15489901602268\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/BLOB.SVG?seed=1",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3ae-c6RHtXntA4fqWwsjOLL4fUBKIuE\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=1&extraPoints=4&randomness=6&size=256&fill=ba493f&stroke=none&strokeWidth=0",
+    "content-length": "942"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#ba493f\" d=\"M128,219.15489901602268C157.48093417615408,220.44875744603502,188.49769483309768,213.97961962715073,207.40969241019275,191.32711651646574C226.74674608547767,168.1654876750265,226.935079199745,136.3101643275003,222.0185809811606,106.54087241962824C216.57547351007187,73.5829727136431,208.49898564465985,37.687849020258206,179.3431561411245,21.38483770540067C148.6500360610737,4.222222459188142,109.50996593543138,8.839056036562326,79.21022472412285,26.686987705685098C51.52946142274875,42.992221750644475,39.05067203992587,74.86180565132912,34.55486183167834,106.67175699959463C30.570862139450593,134.86041054835476,38.682964161718346,162.822291440402,56.87481068400429,184.72044575872962C74.58368955866244,206.03723522959345,100.31365963544408,217.93980166996073,128,219.15489901602268\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg/?seed=1",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3ae-g4s0WNivAmeGgKzgfBxjvkJKbPE\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=1&extraPoints=4&randomness=6&size=256&fill=7491c9&stroke=none&strokeWidth=0",
+    "content-length": "942"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#7491c9\" d=\"M128,219.15489901602268C157.48093417615408,220.44875744603502,188.49769483309768,213.97961962715073,207.40969241019275,191.32711651646574C226.74674608547767,168.1654876750265,226.935079199745,136.3101643275003,222.0185809811606,106.54087241962824C216.57547351007187,73.5829727136431,208.49898564465985,37.687849020258206,179.3431561411245,21.38483770540067C148.6500360610737,4.222222459188142,109.50996593543138,8.839056036562326,79.21022472412285,26.686987705685098C51.52946142274875,42.992221750644475,39.05067203992587,74.86180565132912,34.55486183167834,106.67175699959463C30.570862139450593,134.86041054835476,38.682964161718346,162.822291440402,56.87481068400429,184.72044575872962C74.58368955866244,206.03723522959345,100.31365963544408,217.93980166996073,128,219.15489901602268\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed=%E6%97%A5",
+   "headers": {},
+   "status": 500,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "text/plain; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3b2-CSYaVQGYhA2elmMLful+3D31QbM\"",
+    "blob-version": "1.0-dev",
+    "content-length": "36"
+   },
+   "body": "Failed to generate a blob SVG image."
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed=%F0%9F%98%80",
+   "headers": {},
+   "status": 500,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "text/plain; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3b0-wE5LjLvSoC8eM8pvApZOV4BOEAo\"",
+    "blob-version": "1.0-dev",
+    "content-length": "36"
+   },
+   "body": "Failed to generate a blob SVG image."
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed=%C3%A9&fill=abc",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3b1-0x9vAL61PNrJ+zpRLvY/b8YOq3g\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=é&extraPoints=4&randomness=6&size=256&fill=abc&stroke=none&strokeWidth=0",
+    "content-length": "945"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#abc\" d=\"M128,242.44371957704425C159.67216290007593,239.16003354377466,176.14481125332532,207.12082740925786,195.84797542979138,182.10695489480582C215.30626169964233,157.4039636521544,242.09056557715013,134.08124484956957,237.90546606360658,102.91479457117373C233.40899842535754,69.42958481155013,206.209774484553,43.43367833007837,175.3729168887013,29.629124462568754C145.58821623503803,16.29558347762562,111.28397505670695,18.123122582022297,82.39383428453027,33.29782107620336C54.721821238841585,47.832691570838634,38.271787962233574,75.47166540491979,30.470969163771983,105.73963514803523C22.329963542347826,137.3275643377754,20.929261845371137,171.7230738959223,39.87431128151363,198.27789162992713C59.95156915914467,226.41969856139863,93.61470482220054,246.00869598492073,128,242.44371957704425\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed=a%0Ab",
+   "headers": {},
+   "status": 500,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "text/plain; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3ac-1Z32sc93EwG634bebdqqBaB/MJ4\"",
+    "blob-version": "1.0-dev",
+    "content-length": "36"
+   },
+   "body": "Failed to generate a blob SVG image."
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed=a%09b",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3b3-gYTBkNwE/WcKjoV7265LlWuBrPE\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=a\tb&extraPoints=4&randomness=6&size=256&fill=96c0e0&stroke=none&strokeWidth=0",
+    "content-length": "947"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#96c0e0\" d=\"M128,233.48334288969636C159.32635369253515,232.38185085764988,188.72035673034478,216.40162721438406,206.36247417417184,190.49198784088668C222.58207925627647,166.67148444632844,216.88056386830925,137.1512693483212,213.041106095175,108.58992247885591C208.41860672458773,74.20360656439476,211.46103938381293,33.82360360886871,182.6942302373109,14.426260643170266C150.87495456407672,-7.029348145782933,105.64372597315152,-6.2608091308678055,73.26347283012862,14.338430157698994C43.75083057807332,33.113390844470175,42.71288211238399,72.71276595528984,36.86376459517349,107.19874898836379C31.630932829756865,138.05115483353666,24.095925955464832,170.88169430346008,42.40854379506136,196.25690863913223C61.56380961382493,222.7997535816448,95.2872536486093,234.6335830295503,128,233.48334288969636\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed=a%7Fb",
+   "headers": {},
+   "status": 500,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "text/plain; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3a7-22MFxUpIDmDfN8PrENlOI3E2HMU\"",
+    "blob-version": "1.0-dev",
+    "content-length": "36"
+   },
+   "body": "Failed to generate a blob SVG image."
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed=a%00b",
+   "headers": {},
+   "status": 500,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "text/plain; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3b2-dxjkB/HSgKaduNRIagwkDDYzgls\"",
+    "blob-version": "1.0-dev",
+    "content-length": "36"
+   },
+   "body": "Failed to generate a blob SVG image."
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed=1&seed=2",
+   "headers": {},
+   "status": 500,
+   "responseHeaders": {
+    "content-type": "text/plain; charset=utf-8",
+    "content-length": "36",
+    "etag": "W/\"24-5VAEpyKJhaOzAPvz4Hf7bArD0Ts\""
+   },
+   "body": "Failed to generate a blob SVG image."
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed[a]=1",
+   "headers": {},
+   "status": 500,
+   "responseHeaders": {
+    "content-type": "text/plain; charset=utf-8",
+    "content-length": "36",
+    "etag": "W/\"24-5VAEpyKJhaOzAPvz4Hf7bArD0Ts\""
+   },
+   "body": "Failed to generate a blob SVG image."
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed[]=1",
+   "headers": {},
+   "status": 500,
+   "responseHeaders": {
+    "content-type": "text/plain; charset=utf-8",
+    "content-length": "36",
+    "etag": "W/\"24-5VAEpyKJhaOzAPvz4Hf7bArD0Ts\""
+   },
+   "body": "Failed to generate a blob SVG image."
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?[seed]=x&fill=000",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3ab-cj4N6oX+S+d3v7oA9JC/MFW56Ww\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=x&extraPoints=4&randomness=6&size=256&fill=000&stroke=none&strokeWidth=0",
+    "content-length": "939"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#000\" d=\"M128,220.11515065282583C158.3506254946474,221.15908909696256,189.01847565243503,215.2586042790652,210.49543000873877,193.78791013638008C235.32041388920535,168.97016237047575,254.79683776049447,135.06222610826075,247.40288389464894,100.74707092768165C239.93496753104714,66.08865764269741,207.8684840289231,43.76324637328431,175.20081710339653,29.98649334909966C144.79293971076493,17.16274876449244,109.25877097688557,13.402041043588067,81.10117021808895,30.61357648365778C55.30098019959475,46.38412769886095,51.042381139221476,79.44886397084977,45.61570544134324,109.19632237475064C40.616258267517765,136.60183822380367,35.71593316819851,165.9836577727986,52.32657473386088,188.34754289532725C69.48838494712892,211.453498832488,99.23484733070711,219.1257460447319,128,220.11515065282583\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?extraPoints=abc5",
+   "headers": {},
+   "status": 500,
+   "responseHeaders": {
+    "content-type": "text/plain; charset=utf-8",
+    "content-length": "36",
+    "etag": "W/\"24-5VAEpyKJhaOzAPvz4Hf7bArD0Ts\""
+   },
+   "body": "Failed to generate a blob SVG image."
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?extraPoints=-1",
+   "headers": {},
+   "status": 500,
+   "responseHeaders": {
+    "content-type": "text/plain; charset=utf-8",
+    "content-length": "36",
+    "etag": "W/\"24-5VAEpyKJhaOzAPvz4Hf7bArD0Ts\""
+   },
+   "body": "Failed to generate a blob SVG image."
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?extraPoints=%201",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"241-/Qxpj8WLgnv3xoD+Hyz3FVSWgRQ\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=0.3717857024166733&extraPoints=1&randomness=6&size=256&fill=e0625c&stroke=none&strokeWidth=0",
+    "content-length": "577"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#e0625c\" d=\"M128,242.15520321577787C187.51605431108,242.15520321577787,228.96766020357612,187.51605431108,228.9676602035761,128C228.9676602035761,76.44389398250125,179.55610601749873,42.94592267274855,128,42.945922672748566C68.69295056882167,42.94592267274857,2.1872712559997924,68.69295056882164,2.1872712559998035,127.99999999999997C2.1872712559998075,194.3434606069361,61.656539393063866,242.15520321577787,128,242.15520321577787\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?extraPoints=0",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"1f1-zrjIEsXaPdUDKwCC25SI7DuurRg\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=0.8955211818683892&extraPoints=0&randomness=6&size=256&fill=69dbb9&stroke=none&strokeWidth=0",
+    "content-length": "497"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#69dbb9\" d=\"M128,216.1230857372284C203.35452608475526,214.96486501072246,261.33704954411786,137.96495838198857,220.97781976551738,74.31923072971406C177.8606996760225,6.324363200763756,83.99159343351108,9.772718260384977,39.84433732072232,77.10330442152913C-0.27203625294780664,138.2862449982638,54.84665832518186,217.2474736266254,128,216.1230857372284\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?extraPoints=20&seed=z",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"aa4-w1dUEZ9JIwlC3kGkDLgN36q1fws\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=z&extraPoints=20&randomness=6&size=256&fill=7ebf3d&stroke=none&strokeWidth=0",
+    "content-length": "2724"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#7ebf3d\" d=\"M128,249.47997654601932C139.4038493474724,248.54486354569204,148.83823179999635,239.40781492169918,156.95551137827653,231.34357357416602C164.67173227599895,223.6777703934289,164.28849157226952,208.52293845301668,174.05184541825145,203.72903346580662C185.01640311294761,198.34532530113853,201.78456003046767,213.60788188693311,210.5021541135432,205.05163315016995C218.9433175168934,196.7666989104645,207.2453721779128,181.52855926286708,208.63783738080951,169.78315949883077C209.61602235024608,161.53220034717415,212.7608781702288,153.45477046851076,217.4336684314682,146.58453001193254C224.27545212384263,136.52529420406626,242.22204414521087,132.3407920179764,242.37788968417,120.17633801052146C242.52498106706972,108.69518574830582,221.3166680872948,107.00190504893507,218.08192856032122,95.98487489849356C214.6105219719213,84.16179278324671,228.44808757454135,71.50113790982405,224.64492534408052,59.780562349952746C221.34597734891128,49.61387292088198,210.4007743504375,41.256466168927844,199.82372314503897,39.71678450689899C186.65784840110146,37.80025261968803,174.563808442527,53.67094230013345,161.6170813531417,50.6057163833819C151.3728238701167,48.180318572950775,152.00634090783112,29.348223520303396,142.01541628490412,26.03027368699526C133.02142594362817,23.043402113053894,124.7224353984592,35.130021174457255,115.24575368254705,35.20596663831259C104.35430883190331,35.29324991488904,94.77229651916728,25.68733933259495,83.91055708949469,26.495921960951208C73.6386393379307,27.260596376830588,62.07971667578441,31.230575000935907,56.089213082429524,39.609768754227346C49.442033552351695,48.907485436547546,52.82924294704264,62.089430212091656,50.46877505178463,73.27248536375917C48.692667042529266,81.68705175660142,49.0286838699032,91.26730159431148,43.75216322600323,98.05831161746627C36.13223387649213,107.86534547188404,15.652745085572242,107.89294515785369,14.004793210007108,120.20251423760048C12.43385623738488,131.9368115014633,36.00636405493373,135.08787685588163,37.21817774427987,146.86467959817818C38.60376410052767,160.33026209110437,17.031487845181854,170.60797726415808,20.536823857918336,183.68292968710145C23.54395902273919,194.89958596956106,43.11895951986183,191.39440982599942,51.35204294753733,199.58419476403523C59.26055511558717,207.45111539044922,57.645572824118396,222.38478671732872,66.39696000353264,229.3018834558798C74.81441350989608,235.9550390073485,87.48641556121581,232.86414268232267,97.68268005924023,236.20393198857477C108.21588394800976,239.65408588710315,116.95321714168593,250.38581017708984,128,249.47997654601932\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?size=99999999999999999999999&extraPoints=0",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"243-f0MAlr8EpTgf6eo79Pm6VYHwjNo\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=0.611012076260522&extraPoints=0&randomness=6&size=1e+23&fill=24b786&stroke=none&strokeWidth=0",
+    "content-length": "579"
+   },
+   "body": "<svg width=\"1e+23\" height=\"1e+23\" viewBox=\"0 0 1e+23 1e+23\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#24b786\" d=\"M5e+22,8.959795572154688e+22C8.257284559500209e+22,8.905551125249304e+22,1.0581034823568934e+23,5.538734766138593e+22,8.89567525020931e+22,2.750830845616293e+22C7.154199490175732e+22,-1.2989987537400113e+21,3.1118210427453427e+22,255223988995722580000,1.322760285638454e+22,2.8769446610385762e+22C-3.562257325986398e+21,5.552928744420569e+22,1.8413423903378955e+22,9.012397557602928e+22,5e+22,8.959795572154688e+22\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?size=0",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"ed-1Ugb1mLxwqoTL62DQkYbOD87FC0\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=0.09204790578223765&extraPoints=4&randomness=6&size=0&fill=b798ea&stroke=none&strokeWidth=0",
+    "content-length": "237"
+   },
+   "body": "<svg width=\"0\" height=\"0\" viewBox=\"0 0 0 0\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#b798ea\" d=\"M0,0C0,0,0,0,0,0C0,0,0,0,0,0C0,0,0,0,0,0C0,0,0,0,0,0C0,0,0,0,0,0C0,0,0,0,0,0C0,0,0,0,0,0\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?size=1e3",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3c9-qqcbvRh4Ew0hquchZEssJ8El+xc\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=0.37663053651340306&extraPoints=4&randomness=6&size=1&fill=e56eb9&stroke=none&strokeWidth=0",
+    "content-length": "969"
+   },
+   "body": "<svg width=\"1\" height=\"1\" viewBox=\"0 0 1 1\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#e56eb9\" d=\"M0.5,0.841340514991316C0.6070182811081002,0.8445148516354212,0.7050460884353341,0.7992511078874587,0.7823110131793196,0.725135520398937C0.8783924957471234,0.6329703425918464,0.980783296929898,0.5258401010538636,0.9669524647433172,0.3934211470719413C0.9516292408441716,0.24671375788646915,0.848764470164496,0.11527358295947349,0.7126705714550561,0.05838500795231011C0.5833263380525153,0.004317858774856971,0.4410857566474913,0.054979787256384915,0.31804798952098123,0.12217275709096342C0.20442387342080404,0.18422477562076695,0.09720080551344502,0.27579271772575187,0.07968901147229418,0.4040667596540779C0.06339256656621683,0.5234383587176908,0.15444670107751268,0.6221290106205216,0.23793672048618708,0.7089884916155169C0.30928714578491806,0.7832184529224375,0.39708424959876143,0.8382878660945893,0.5,0.841340514991316\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?size=+5",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3a9-SbWFGKXXKFU8O8XVjnjJIzxCA0U\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=0.3919872271362692&extraPoints=4&randomness=6&size=5&fill=b511dd&stroke=none&strokeWidth=0",
+    "content-length": "937"
+   },
+   "body": "<svg width=\"5\" height=\"5\" viewBox=\"0 0 5 5\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#b511dd\" d=\"M2.5,4.699443253193749C3.125748272764562,4.741319432135931,3.588448046248196,4.169269381900287,3.9559263854155278,3.6610625485406305C4.296576117200337,3.1899585322673234,4.514711486247501,2.636120677158904,4.404751895839077,2.0652528094424643C4.290049147739677,1.4697602927324014,3.9166623331742567,0.955043252818614,3.3802183131497463,0.6722078390897432C2.8181421623281313,0.3758581087721249,2.1262545818259544,0.26201862849987967,1.571174471592209,0.5712739165786143C1.0431227442768716,0.8654707109523327,0.8594701455703031,1.5100803809470364,0.797141603017576,2.11133368307829C0.7447404651699169,2.6168221138351457,0.990178938425949,3.0567378390024733,1.269510240791334,3.4812828382612278C1.6032733202263958,3.9885566207247765,1.8941283096129675,4.658897250229078,2.5,4.699443253193749\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?size=0x10",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"ed-q6hz/i4KTtM6KRRY5Fxr6SFe5RE\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=0.7378649201709777&extraPoints=4&randomness=6&size=0&fill=71f29e&stroke=none&strokeWidth=0",
+    "content-length": "237"
+   },
+   "body": "<svg width=\"0\" height=\"0\" viewBox=\"0 0 0 0\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#71f29e\" d=\"M0,0C0,0,0,0,0,0C0,0,0,0,0,0C0,0,0,0,0,0C0,0,0,0,0,0C0,0,0,0,0,0C0,0,0,0,0,0C0,0,0,0,0,0\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?size=-0",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"ed-ZsUjwLQE5cXOypERLra3PNCRwc4\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=0.9033881521318108&extraPoints=4&randomness=6&size=0&fill=90f9e1&stroke=none&strokeWidth=0",
+    "content-length": "237"
+   },
+   "body": "<svg width=\"0\" height=\"0\" viewBox=\"0 0 0 0\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#90f9e1\" d=\"M0,0C0,0,0,0,0,0C0,0,0,0,0,0C0,0,0,0,0,0C0,0,0,0,0,0C0,0,0,0,0,0C0,0,0,0,0,0C0,0,0,0,0,0\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?size=1111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"1f7-c5AptnjvBHcXBOmt/JjA+AyvKms\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=0.8208310261834413&extraPoints=4&randomness=6&size=Infinity&fill=b22818&stroke=none&strokeWidth=0",
+    "content-length": "503"
+   },
+   "body": "<svg width=\"Infinity\" height=\"Infinity\" viewBox=\"0 0 Infinity Infinity\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#b22818\" d=\"MInfinity,InfinityCInfinity,Infinity,NaN,Infinity,Infinity,InfinityCInfinity,NaN,Infinity,Infinity,Infinity,InfinityCNaN,NaN,Infinity,Infinity,Infinity,InfinityCNaN,NaN,Infinity,NaN,Infinity,InfinityCNaN,Infinity,Infinity,NaN,Infinity,InfinityCNaN,Infinity,NaN,NaN,Infinity,InfinityCInfinity,Infinity,NaN,NaN,Infinity,Infinity\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?randomness=9999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3aa-upLqdP89Sdc5NMjME/4r14nUzbA\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=0.02192824729718268&extraPoints=4&randomness=Infinity&size=256&fill=3152a5&stroke=none&strokeWidth=0",
+    "content-length": "938"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#3152a5\" d=\"M128,202.23221641778946C148.45086930724517,186.45040985001347,114.3714129623769,150.0552654239352,128.72278280874968,128.57640005591955C140.30712557852308,111.23878410758587,177.86350543901764,133.6100547961066,186.5243555007392,114.642197764067C193.42413922765465,99.53119707112683,163.27784424241656,91.90734933870749,147.01712466620364,88.51053372934457C135.1635671671064,86.03436107593289,124.14812820138,92.50631845676848,114.30165417953367,99.55509180615442C106.86387521441618,104.87955800914479,104.52985316606919,113.48803849193605,100.5925095816419,121.7444191625992C93.868378177761,135.84453193141582,78.97002325445821,148.29693812940374,84.00544105079726,163.08449001760738C90.66267554704682,182.63484403526257,111.64963413984017,214.8496903960714,128,202.23221641778946\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?randomness=0&seed=r",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"373-+Bw5C1XTFm768wJkRveu8cl26dw\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=r&extraPoints=4&randomness=0&size=256&fill=aa253b&stroke=none&strokeWidth=0",
+    "content-length": "883"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#aa253b\" d=\"M128,256C166.9535529625856,256,203.78728673757166,238.26180869805313,228.07442975590783,207.8066946379179C252.361572774244,177.3515805777827,261.4587537454247,137.49422651546942,252.7907727592734,99.51732045359176C244.1227917731221,61.540414391714116,218.6330571205251,29.57729811981082,183.53711860704746,12.675984908490364C148.44118009356978,-4.225328302830103,107.55881990643024,-4.225328302830132,72.46288139295257,12.67598490849035C37.366942879474905,29.577298119810806,11.877208226877872,61.54041439171409,3.2092272407265767,99.51732045359174C-5.458753745424733,137.4942265154694,3.6384272257559935,177.35158057778267,27.92557024409217,207.80669463791787C52.21271326242835,238.26180869805307,89.0464470374144,256,128,256\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?randomness=100&seed=r",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3b1-m+Xwx5wbxwCGVCL/17OM4LdSleQ\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=r&extraPoints=4&randomness=100&size=256&fill=0e65f9&stroke=none&strokeWidth=0",
+    "content-length": "945"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#0e65f9\" d=\"M128,242.01957402446055C159.23659320953828,247.48175654878122,189.88371000250908,212.98925764374457,195.42009349661402,181.7657304395133C199.99357781299386,155.97266315603085,158.1978978202567,147.7445426040428,149.07004459190577,123.19089981678803C142.82612074715905,106.39493784858371,165.06927781632845,87.07687486796664,154.76859134299644,72.41444732016686C135.17993722621034,44.5311385242067,107.72842922703877,8.913041019028384,74.71234332776726,17.34704074690805C40.838739365479086,26.00009451808648,24.786368538375662,70.12062117044061,27.21848895687748,104.99727776522843C29.203070539160155,133.45621828604783,67.92651023992477,139.4460541632528,84.82950332794088,162.4273222808035C103.64412709416318,188.00763879935832,96.72021954000681,236.54983956759958,128,242.01957402446055\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?strokeWidth=x1",
+   "headers": {},
+   "status": 500,
+   "responseHeaders": {
+    "content-type": "text/plain; charset=utf-8",
+    "content-length": "36",
+    "etag": "W/\"24-5VAEpyKJhaOzAPvz4Hf7bArD0Ts\""
+   },
+   "body": "Failed to generate a blob SVG image."
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?strokeWidth=-5",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3b1-gS/wdH9a1yBme5EXkRBNvMJrL9M\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=0.7703749837819487&extraPoints=4&randomness=6&size=256&fill=cc3006&stroke=none&strokeWidth=-5",
+    "content-length": "945"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"-5\" fill=\"#cc3006\" d=\"M128,214.45352794975042C154.9053489375674,214.83873421788533,179.9822705709185,203.739975711358,198.53082574568685,184.2464566280872C219.64883995903517,162.05257633984368,237.10909306321543,134.38518875514387,233.0848713246024,104.01506386303092C228.64414297744713,70.50163362110433,208.85673337356272,37.83277015909076,177.46693879584421,25.280843167495334C147.74466209839147,13.395711322916656,117.34648841607927,32.10415141699373,88.63246231516291,46.25246566706798C60.41625631052801,60.15548811663197,25.823601133174236,72.41891982481688,19.334386689932074,103.19778287137356C12.903335406202892,133.70077340105422,38.175086202289734,159.96138107116488,59.9569986830693,182.2624828499426C78.40230931741775,201.14745220976133,101.60438033805055,214.0756195208844,128,214.45352794975042\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?strokeWidth=-0",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3ac-qMEn+K67fMSnjyhUY/GT3TuChyY\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=0.4898299139458686&extraPoints=4&randomness=6&size=256&fill=c0f4a1&stroke=none&strokeWidth=0",
+    "content-length": "940"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#c0f4a1\" d=\"M128,254.0131766833365C164.81210960226312,254.4541837258849,194.88452421288824,228.42629704127788,217.7618156200884,199.5826592947894C240.5453475187996,170.85723332652287,259.53968032362087,135.55697497462478,250.0402438082673,100.1451107377801C240.8297129533541,65.81022490994258,207.28000873424193,44.39671274972677,173.31637488905605,33.899577927781806C145.11627804490126,25.183778555007777,117.52570200889848,38.22204770616075,90.89921079790318,50.959417392126014C64.14070320861205,63.759940026094476,35.08969949942457,76.53440828377614,25.508150278700185,104.6069041229374C14.84571744411304,135.84622612494394,22.222530165965033,170.2440289219216,40.89514199620325,197.46380630040835C61.49767134387943,227.4968979415755,91.58214084588613,253.57689273941082,128,254.0131766833365\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?stroke=000&strokeWidth=3&seed=s",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3ae-2PwgILHfdFW5U7Br+dYk7MfqpM0\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=s&extraPoints=4&randomness=6&size=256&fill=c9040d&stroke=000&strokeWidth=3",
+    "content-length": "942"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"#000\" stroke-width=\"3\" fill=\"#c9040d\" d=\"M128,218.98965705931187C158.10425578387074,218.894269032589,189.6097465582027,215.55052253306008,209.91492198853314,193.32497043823327C231.73365004482105,169.44272038224378,239.66539440798533,135.68816216572537,233.02859279986205,104.0279090690512C226.2444635219597,71.66484284208248,206.3316652465564,41.33055755803237,175.53118050898985,29.300486668740618C146.75893205016263,18.06260546157123,117.40105294052283,34.80209770391343,89.44928839239734,47.94862249372352C60.993173259159725,61.332357977639006,27.797035094692127,72.9501522379839,18.713952613146475,103.05617284205796C9.127253102926455,134.83144005625996,22.665309330403833,169.695142072271,45.43153857350195,193.84615074859542C66.19448911467475,215.87202922462714,97.73070468441517,219.0855680285507,128,218.98965705931187\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?fill=a&fill=b&seed=x",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3ab-JtKT+3zqtGUF5Sdos2N72X3/lW8\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=x&extraPoints=4&randomness=6&size=256&fill=a,b&stroke=none&strokeWidth=0",
+    "content-length": "939"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#a,b\" d=\"M128,220.11515065282583C158.3506254946474,221.15908909696256,189.01847565243503,215.2586042790652,210.49543000873877,193.78791013638008C235.32041388920535,168.97016237047575,254.79683776049447,135.06222610826075,247.40288389464894,100.74707092768165C239.93496753104714,66.08865764269741,207.8684840289231,43.76324637328431,175.20081710339653,29.98649334909966C144.79293971076493,17.16274876449244,109.25877097688557,13.402041043588067,81.10117021808895,30.61357648365778C55.30098019959475,46.38412769886095,51.042381139221476,79.44886397084977,45.61570544134324,109.19632237475064C40.616258267517765,136.60183822380367,35.71593316819851,165.9836577727986,52.32657473386088,188.34754289532725C69.48838494712892,211.453498832488,99.23484733070711,219.1257460447319,128,220.11515065282583\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?fill[]=a&fill[]=b",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3b2-yiCxQQ7PT2unXRquCE8ayHWstpk\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=0.6027967969421297&extraPoints=4&randomness=6&size=256&fill=a,b&stroke=none&strokeWidth=0",
+    "content-length": "946"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#a,b\" d=\"M128,220.48860970139503C156.87298950328903,221.38916795102992,184.40701724282832,209.84388846189623,203.92522219310587,188.54834424398564C225.38946055219108,165.12955966599242,240.6702218858871,134.82527806292376,235.19375865178233,103.53372409237801C229.41263526209545,70.50139522870333,205.64355671488877,44.020198544162845,175.9150832036966,28.50330450898022C144.83833640715665,12.282673913246214,108.43150868148284,6.634658592125669,76.27083181730903,20.583275441753244C42.59127372275708,35.19065617287849,13.213293086487042,64.38073469602588,9.087780199175768,100.85906180521468C5.2906519690148075,134.43376862078827,33.97003078123683,160.02635975778816,57.79032473962738,183.9903476622224C77.35392437344176,203.67196308690453,100.26280543661832,219.62347727778732,128,220.48860970139503\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?fill[a]=b",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3b0-KAUOQd94wuIe2FM7u9cw0c+s7I0\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=0.4594550032634288&extraPoints=4&randomness=6&size=256&fill=[object Object]&stroke=none&strokeWidth=0",
+    "content-length": "944"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#[object Object]\" d=\"M128,210.3073139116168C154.56659908186606,210.2064301481913,182.3875841486816,205.3457644285734,199.3724519455351,184.9176311258524C216.7066318880944,164.0693712044209,218.802559912972,135.0834623771549,212.4626307038137,108.72195571202941C206.2235091526248,82.77960857689021,188.90894844137264,62.552554071497795,166.47118795957562,48.11375505038521C138.8182894157964,30.318991408587582,107.86554088649737,11.059977634814132,76.6188038352293,21.30584678237311C41.516370216815204,32.81600674003661,11.655832501452231,63.73979246230997,7.039818649942788,100.39162794580031C2.7397883876866027,134.53450680538322,30.476279263719842,162.31941616830443,55.94457640066062,185.4622828451223C75.72687086150978,203.438317945048,101.27048991634416,210.40881631180923,128,210.3073139116168\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?extraPoints[]=3&seed=e",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"340-oElDrKDwspgxKiUkAunFXiozyyc\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=e&extraPoints=3&randomness=6&size=256&fill=798e01&stroke=none&strokeWidth=0",
+    "content-length": "832"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#798e01\" d=\"M128,237.95288540050387C165.06822502672964,237.73284391306245,195.0878046858223,209.428994228441,211.30058786317778,176.09361682645977C225.59196665665746,146.7088714398244,217.12451799184728,114.21851091390154,202.35445424552358,85.07143582589927C185.48612916002793,51.78367577827258,165.26982208417985,13.600146182757538,128.00000000000003,11.709188226610422C88.7492775772501,9.717725383504288,57.288532065445125,41.84738760236161,39.31806878663801,76.79946314170952C22.923335024765453,108.68678646788395,25.68231627915223,145.67995506249713,42.96868001429921,177.09285548329348C60.979715632824956,209.82263469127187,90.6424482331114,238.1746443666273,128,237.95288540050387\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed=%ZZ",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3ad-7cqlGJaZRimoY5GrDhU5dArV1Vw\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=%ZZ&extraPoints=4&randomness=6&size=256&fill=a81a58&stroke=none&strokeWidth=0",
+    "content-length": "941"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#a81a58\" d=\"M128,247.9957870170474C165.45797190148903,251.93799243625094,204.05722813919522,236.8279286898686,227.36726473517697,207.24274935233657C250.53527653207655,177.83782838265063,257.7229160722357,136.22403929113716,243.27415799158186,101.6894256726023C230.71527744016188,71.67189164624574,192.70322429076634,68.63643680822287,163.43120279710735,54.426349285513C133.94444466427376,40.11201797363864,107.39407092871028,10.281229792773608,76.29249827622601,20.62826630728229C42.72199678571845,31.796679191538928,22.949611058405328,67.84891145841452,17.85017184368037,102.85902051812363C13.180921804207177,134.91567346085793,32.21799071012949,162.9608786353585,51.80224201192415,188.7656842879921C72.26381311665509,215.72647321826585,94.33977713841006,244.45326973059272,128,247.9957870170474\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed=a+b",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3b0-qcQRG2tqsZvu6l0JecXIseOtBRU\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=a b&extraPoints=4&randomness=6&size=256&fill=8f64f4&stroke=none&strokeWidth=0",
+    "content-length": "944"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#8f64f4\" d=\"M128,215.93586467579007C153.6200432604523,212.57065396644597,173.14346157228005,196.8076390983782,191.58503611105252,178.70737422969108C215.07620618553858,155.65096982508777,249.71254403684176,133.89247061537455,244.7421075878063,101.35437575653042C239.6362443888457,67.92973331164015,201.36029793250844,53.545678070362875,170.39214419657685,39.97180552922838C141.3183957970611,27.22828331498203,110.19137881484428,18.136051412004136,80.49939654437415,29.363980574295027C47.38426387571251,41.886363230214286,17.630219921761736,66.49822368573749,9.268321785427403,100.90026924413266C0.7928618309257978,135.76952437367873,13.56653234271004,173.7351669628756,39.33868464312813,198.70503962041613C62.08766941589286,220.745855080561,96.59463006966935,220.06098211396397,128,215.93586467579007\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed=",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3ae-FLIJv6RnQ1jwTRqxjvaD778SqhM\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=&extraPoints=4&randomness=6&size=256&fill=210275&stroke=none&strokeWidth=0",
+    "content-length": "942"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#210275\" d=\"M128,223.38247083500028C161.9435066813752,227.34239738402007,199.9895319029051,228.9545566103184,223.53538514709413,204.18692735143884C248.8105359182771,177.6002686616571,256.3945372550102,136.02387685470302,243.8052124592057,101.56821595582142C232.48964558079228,70.59869681440071,195.89681721995765,62.98718628934384,166.49311569870343,48.06822163090783C135.71525444783768,32.45203045402477,106.30464313032692,3.920179166385827,73.70935687585137,15.264317919032521C38.6517359077963,27.46542311855216,16.217364706551226,64.70982354750066,12.542641236213228,101.64761129184326C9.273368713195925,134.50986487592493,34.12327974043953,160.77946421920603,56.849124542392346,184.74092977312822C76.38912706785285,205.34333648309314,99.79636921414208,220.09217123879054,128,223.38247083500028\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3ae-/3b+2kkHzcd69VB70Kt7L+52hhA\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=&extraPoints=4&randomness=6&size=256&fill=da2add&stroke=none&strokeWidth=0",
+    "content-length": "942"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#da2add\" d=\"M128,223.38247083500028C161.9435066813752,227.34239738402007,199.9895319029051,228.9545566103184,223.53538514709413,204.18692735143884C248.8105359182771,177.6002686616571,256.3945372550102,136.02387685470302,243.8052124592057,101.56821595582142C232.48964558079228,70.59869681440071,195.89681721995765,62.98718628934384,166.49311569870343,48.06822163090783C135.71525444783768,32.45203045402477,106.30464313032692,3.920179166385827,73.70935687585137,15.264317919032521C38.6517359077963,27.46542311855216,16.217364706551226,64.70982354750066,12.542641236213228,101.64761129184326C9.273368713195925,134.50986487592493,34.12327974043953,160.77946421920603,56.849124542392346,184.74092977312822C76.38912706785285,205.34333648309314,99.79636921414208,220.09217123879054,128,223.38247083500028\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?&&seed=x&&",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3ae-IAyxiNpWFFS3Wvq0+kfztgfKCAs\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=x&extraPoints=4&randomness=6&size=256&fill=051f7f&stroke=none&strokeWidth=0",
+    "content-length": "942"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#051f7f\" d=\"M128,220.11515065282583C158.3506254946474,221.15908909696256,189.01847565243503,215.2586042790652,210.49543000873877,193.78791013638008C235.32041388920535,168.97016237047575,254.79683776049447,135.06222610826075,247.40288389464894,100.74707092768165C239.93496753104714,66.08865764269741,207.8684840289231,43.76324637328431,175.20081710339653,29.98649334909966C144.79293971076493,17.16274876449244,109.25877097688557,13.402041043588067,81.10117021808895,30.61357648365778C55.30098019959475,46.38412769886095,51.042381139221476,79.44886397084977,45.61570544134324,109.19632237475064C40.616258267517765,136.60183822380367,35.71593316819851,165.9836577727986,52.32657473386088,188.34754289532725C69.48838494712892,211.453498832488,99.23484733070711,219.1257460447319,128,220.11515065282583\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?fill=",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3b7-6f3d4QtQQHTLE4eI1F6pCAdM2FY\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=0.09726340719498694&extraPoints=4&randomness=6&size=256&fill=8df470&stroke=none&strokeWidth=0",
+    "content-length": "951"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#8df470\" d=\"M128,250.85934567078948C161.8080926988178,247.67562484615357,179.97176517253894,212.49644436365898,197.43862228090276,183.37545342967672C211.24586080833987,160.35583029505483,215.6184786647642,135.2620007487853,213.38002175776631,108.51256719050082C210.46057810472436,73.6253804950301,214.29335645069858,29.463021237973532,183.21078655295162,13.353620401207777C151.88709525684067,-2.8807482638085133,117.34492891468243,24.90359063965027,87.09626579791981,43.062520729672784C61.5715503568252,58.385562329012124,38.28812763844734,77.06324854873887,29.634605633412974,105.54874063001287C20.130940009088206,136.83271861346103,21.637828748833176,171.12921766771507,39.96608919136999,198.20470118912942C60.132276548952134,227.99526834097844,92.18412002652427,254.23214057939438,128,250.85934567078948\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?fill=%23%23f",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3b0-glebHX9iLlNFbWQCrAATjzQPBVc\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=0.07569068414159119&extraPoints=4&randomness=6&size=256&fill=##f&stroke=none&strokeWidth=0",
+    "content-length": "944"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"###f\" d=\"M128,214.92093540355563C158.70363015411434,216.64373359350384,194.87522251655014,220.66022922906419,213.69659313059176,196.34075253952955C232.38761243501196,172.18970543468328,214.70184796466668,139.47892626883186,209.70206002145005,109.35203795587168C203.97549217498835,74.8458405158363,213.01052506720356,31.628730021357946,183.2983134742785,13.171868876296415C152.25973515403967,-6.108914999555328,110.5774124675998,8.50246102405221,80.3131497034301,28.977235024030705C54.73552512683682,46.281343395771856,47.576911248811754,78.02027389087618,42.43523087347084,108.47039980916993C37.78337466840702,136.01968270067948,36.06607113375254,165.5794608561332,53.569983847590294,187.3559572156342C71.00860850262245,209.05122915416473,100.20865668859574,213.36154728844377,128,214.92093540355563\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?fill=%22%3E%3Cscript%3E",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3bb-aC98aNWVRS/GB19RoIJCG1rF25g\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=0.5263790471944958&extraPoints=4&randomness=6&size=256&fill=\"><script>&stroke=none&strokeWidth=0",
+    "content-length": "955"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#\"><script>\" d=\"M128,254.00333484262228C162.409414682436,249.15894432518527,176.47342455243816,211.0965507107219,197.7273096176647,183.60567389845173C218.28136502814905,157.0199930430171,251.40787026025706,134.21366405477454,246.2898468834155,101.0011143622504C240.95718673829558,66.39571555447134,205.6659057437712,47.416101973826734,174.33256661665007,31.789434062413022C142.24261016795435,15.785423424381467,106.61398470957906,1.0694407691485353,73.49822466954544,14.825897375132755C38.601481363272256,29.322183566438007,17.04453818153257,63.916090287109725,8.425779615657078,100.70796449198406C-0.2600141473679063,137.78599946142467,4.9530853727989985,177.42100409500932,28.375071549153148,207.44822930886383C52.094164820554454,237.85634884946086,89.81173717905477,259.37973720210823,128,254.00333484262228\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed=%C3",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3ac-uWF/5/7sc3CB8AGoGaqShOmlDUw\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=%C3&extraPoints=4&randomness=6&size=256&fill=fcc4d9&stroke=none&strokeWidth=0",
+    "content-length": "940"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#fcc4d9\" d=\"M128,209.3307604342699C161.04741645140362,211.30032272577742,197.59529072104388,225.27324958408644,222.1957493327015,203.11860343866692C249.86068981397884,178.20415055499794,261.83369003632043,135.3261989902119,248.96759406556743,100.38993604185761C237.15400873611662,68.31163316189247,197.79655004487736,61.47955601907316,165.7007576988212,49.71356997140853C139.26082590991865,40.02096400065554,111.25110226170736,28.317448914903885,85.91905965912036,40.61802699427942C60.659170208788765,52.883569387945975,50.95192754559513,81.6221186239157,43.97300469650624,108.82138664936576C36.66011456594181,137.3222402915375,28.031906922648776,170.0971280682287,46.904406887728655,192.67157746267154C65.5266906545109,214.94672931218966,99.01744899109963,207.603456284405,128,209.3307604342699\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed=longlonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglong",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3b0-fz7xqG+6iwIh+oMx1O1e8xnIZwg\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=longlonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglonglong&extraPoints=4&randomness=6&size=256&fill=b88aea&stroke=none&strokeWidth=0",
+    "content-length": "944"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#b88aea\" d=\"M128,208.24963938444853C157.14746456446986,209.7576027282914,188.44506680789274,213.109492523458,209.86775313423072,193.28735453214304C234.94432240478022,170.08432532947583,248.742314985911,135.42281575632302,243.12855436870916,101.72265874937055C237.13374767220589,65.73503108326804,215.1892146213039,30.502039948450875,180.74677145767657,18.47020046802362C148.98890091408748,7.376167480718802,117.71474587283726,29.735844589311633,89.50080962731349,48.05560744040473C66.94685541955755,62.700252868284544,48.57225115934399,82.2909789279912,42.21611162578492,108.42038727077234C35.73754458723094,135.05308196425577,38.24369299172011,164.54396963320764,56.107369760721284,185.33245947258717C73.35403013072873,205.40290905031856,101.57272402955515,206.88240679538728,128,208.24963938444853\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?size=12.9&randomness=3.7&extraPoints=2.2",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"2c8-0KDHVq0P6Ac9ve4TjO17i/HeWwQ\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=0.9320485901553184&extraPoints=2&randomness=3&size=12&fill=ffccf6&stroke=none&strokeWidth=0",
+    "content-length": "712"
+   },
+   "body": "<svg width=\"12\" height=\"12\" viewBox=\"0 0 12 12\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#ffccf6\" d=\"M6,11.866882174526555C8.399670064906744,11.850603184429117,10.261987486560036,9.906225854481093,10.916863983150732,7.597585951823854C11.49861093743901,5.546750047785217,10.438015071872409,3.5180273123335937,8.730148921595909,2.242272384121521C6.93573577327248,0.9018679169145727,4.546042714889455,0.18937242134422116,2.70278099589906,1.4617673749214968C0.7411348629977845,2.815882536372947,0.1533968758817701,5.393448002889569,0.8734441905388419,7.665718956331159C1.6113074271853558,9.994212051320034,3.5574505760209103,11.883452051555466,6,11.866882174526555\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed=x%2526y",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3b3-LgwpgArJOHk7bsqf13Ia9Nzo1cs\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=x%26y&extraPoints=4&randomness=6&size=256&fill=e5a392&stroke=none&strokeWidth=0",
+    "content-length": "947"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#e5a392\" d=\"M128,236.94056380540133C158.92711042934567,234.48311573340885,181.83657135965575,210.55339957951742,199.79705641565238,185.25624189157145C216.23458114998857,162.10415808606302,225.54333017666374,134.83852742548004,220.3032534365622,106.93238473812451C214.78875916784716,77.56482553165706,198.60405870649794,50.24623386628086,171.92037946705148,36.79839229109133C144.6989122518191,23.079520344320997,112.05239369538357,24.663558850390277,85.02141785683523,38.75405458537659C58.995698585904094,52.32053803670802,44.801558942180975,78.9430853207838,36.86496473126509,107.19902291159508C28.25439745850642,137.85444575605894,22.009431524030738,171.87288782374551,40.31203595877811,197.92881784815157C59.6586687742358,225.47104620393813,94.44767158841067,239.60660999016494,128,236.94056380540133\"/>\n</svg>"
+  },
+  {
+   "method": "HEAD",
+   "target": "/blob.svg?seed=1&fill=fff",
+   "headers": {},
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3ab-3yj7VmkSAiX2/NacjYBWg8zMdCk\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=1&extraPoints=4&randomness=6&size=256&fill=fff&stroke=none&strokeWidth=0",
+    "content-length": "939"
+   },
+   "body": ""
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed=1&fill=fff",
+   "headers": {
+    "If-None-Match": "\"3ab-3yj7VmkSAiX2/NacjYBWg8zMdCk\""
+   },
+   "status": 304,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3ab-3yj7VmkSAiX2/NacjYBWg8zMdCk\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=1&extraPoints=4&randomness=6&size=256&fill=fff&stroke=none&strokeWidth=0"
+   },
+   "body": ""
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed=1&fill=fff",
+   "headers": {
+    "If-None-Match": "W/\"3ab-3yj7VmkSAiX2/NacjYBWg8zMdCk\", \"x\""
+   },
+   "status": 304,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3ab-3yj7VmkSAiX2/NacjYBWg8zMdCk\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=1&extraPoints=4&randomness=6&size=256&fill=fff&stroke=none&strokeWidth=0"
+   },
+   "body": ""
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed=1&fill=fff",
+   "headers": {
+    "If-None-Match": "\"3ab-3yj7VmkSAiX2/NacjYBWg8zMdCk\"",
+    "Cache-Control": "no-cache"
+   },
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3ab-3yj7VmkSAiX2/NacjYBWg8zMdCk\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=1&extraPoints=4&randomness=6&size=256&fill=fff&stroke=none&strokeWidth=0",
+    "content-length": "939"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#fff\" d=\"M128,219.15489901602268C157.48093417615408,220.44875744603502,188.49769483309768,213.97961962715073,207.40969241019275,191.32711651646574C226.74674608547767,168.1654876750265,226.935079199745,136.3101643275003,222.0185809811606,106.54087241962824C216.57547351007187,73.5829727136431,208.49898564465985,37.687849020258206,179.3431561411245,21.38483770540067C148.6500360610737,4.222222459188142,109.50996593543138,8.839056036562326,79.21022472412285,26.686987705685098C51.52946142274875,42.992221750644475,39.05067203992587,74.86180565132912,34.55486183167834,106.67175699959463C30.570862139450593,134.86041054835476,38.682964161718346,162.822291440402,56.87481068400429,184.72044575872962C74.58368955866244,206.03723522959345,100.31365963544408,217.93980166996073,128,219.15489901602268\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed=1&fill=fff",
+   "headers": {
+    "If-None-Match": "*"
+   },
+   "status": 304,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3ab-3yj7VmkSAiX2/NacjYBWg8zMdCk\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=1&extraPoints=4&randomness=6&size=256&fill=fff&stroke=none&strokeWidth=0"
+   },
+   "body": ""
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed=1&fill=fff",
+   "headers": {
+    "If-Modified-Since": "Fri, 01 Jan 2100 00:00:00 GMT"
+   },
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3ab-3yj7VmkSAiX2/NacjYBWg8zMdCk\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=1&extraPoints=4&randomness=6&size=256&fill=fff&stroke=none&strokeWidth=0",
+    "content-length": "939"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#fff\" d=\"M128,219.15489901602268C157.48093417615408,220.44875744603502,188.49769483309768,213.97961962715073,207.40969241019275,191.32711651646574C226.74674608547767,168.1654876750265,226.935079199745,136.3101643275003,222.0185809811606,106.54087241962824C216.57547351007187,73.5829727136431,208.49898564465985,37.687849020258206,179.3431561411245,21.38483770540067C148.6500360610737,4.222222459188142,109.50996593543138,8.839056036562326,79.21022472412285,26.686987705685098C51.52946142274875,42.992221750644475,39.05067203992587,74.86180565132912,34.55486183167834,106.67175699959463C30.570862139450593,134.86041054835476,38.682964161718346,162.822291440402,56.87481068400429,184.72044575872962C74.58368955866244,206.03723522959345,100.31365963544408,217.93980166996073,128,219.15489901602268\"/>\n</svg>"
+  },
+  {
+   "method": "HEAD",
+   "target": "/blob.svg?seed=1&fill=fff",
+   "headers": {
+    "If-None-Match": "\"3ab-3yj7VmkSAiX2/NacjYBWg8zMdCk\""
+   },
+   "status": 304,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3ab-3yj7VmkSAiX2/NacjYBWg8zMdCk\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=1&extraPoints=4&randomness=6&size=256&fill=fff&stroke=none&strokeWidth=0"
+   },
+   "body": ""
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed=1&fill=fff",
+   "headers": {
+    "Host": "blobcdn.com"
+   },
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3ab-3yj7VmkSAiX2/NacjYBWg8zMdCk\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=1&extraPoints=4&randomness=6&size=256&fill=fff&stroke=none&strokeWidth=0",
+    "content-length": "939"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#fff\" d=\"M128,219.15489901602268C157.48093417615408,220.44875744603502,188.49769483309768,213.97961962715073,207.40969241019275,191.32711651646574C226.74674608547767,168.1654876750265,226.935079199745,136.3101643275003,222.0185809811606,106.54087241962824C216.57547351007187,73.5829727136431,208.49898564465985,37.687849020258206,179.3431561411245,21.38483770540067C148.6500360610737,4.222222459188142,109.50996593543138,8.839056036562326,79.21022472412285,26.686987705685098C51.52946142274875,42.992221750644475,39.05067203992587,74.86180565132912,34.55486183167834,106.67175699959463C30.570862139450593,134.86041054835476,38.682964161718346,162.822291440402,56.87481068400429,184.72044575872962C74.58368955866244,206.03723522959345,100.31365963544408,217.93980166996073,128,219.15489901602268\"/>\n</svg>"
+  },
+  {
+   "method": "GET",
+   "target": "/blob.svg?seed=1&fill=fff",
+   "headers": {
+    "Host": "example.com:8080"
+   },
+   "status": 200,
+   "responseHeaders": {
+    "content-disposition": "filename=\"blob.svg\"",
+    "content-type": "image/svg+xml; charset=utf-8",
+    "cache-control": "public, max-age=0, must-revalidate",
+    "etag": "\"3ab-3yj7VmkSAiX2/NacjYBWg8zMdCk\"",
+    "blob-version": "1.0-dev",
+    "blob-path": "/blob.svg?seed=1&extraPoints=4&randomness=6&size=256&fill=fff&stroke=none&strokeWidth=0",
+    "content-length": "939"
+   },
+   "body": "<svg width=\"256\" height=\"256\" viewBox=\"0 0 256 256\" xmlns=\"http://www.w3.org/2000/svg\">\n    <path stroke=\"none\" stroke-width=\"0\" fill=\"#fff\" d=\"M128,219.15489901602268C157.48093417615408,220.44875744603502,188.49769483309768,213.97961962715073,207.40969241019275,191.32711651646574C226.74674608547767,168.1654876750265,226.935079199745,136.3101643275003,222.0185809811606,106.54087241962824C216.57547351007187,73.5829727136431,208.49898564465985,37.687849020258206,179.3431561411245,21.38483770540067C148.6500360610737,4.222222459188142,109.50996593543138,8.839056036562326,79.21022472412285,26.686987705685098C51.52946142274875,42.992221750644475,39.05067203992587,74.86180565132912,34.55486183167834,106.67175699959463C30.570862139450593,134.86041054835476,38.682964161718346,162.822291440402,56.87481068400429,184.72044575872962C74.58368955866244,206.03723522959345,100.31365963544408,217.93980166996073,128,219.15489901602268\"/>\n</svg>"
+  }
+ ]
+}

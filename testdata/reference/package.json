@@ -1,0 +1,12 @@
+{
+  "name": "blobcdn-reference",
+  "description": "The original Express/Bun implementation of BlobCDN, kept as the oracle for the Go port's golden tests.",
+  "private": true,
+  "dependencies": {
+    "blobs": "2.3.0-beta.2",
+    "etag": "1.8.1",
+    "express": "4.21.1",
+    "mime": "1.6.0",
+    "randomcolor": "0.6.2"
+  }
+}
