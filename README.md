@@ -55,10 +55,6 @@ The `Blob-Path` response header holds a URL that reproduces that blob. `Blob-Ver
 
 `HEAD` works the same way. Other methods return `405`, and unknown paths return `404`.
 
-### `GET /favicon.ico`
-
-Returns the favicon embedded in the binary.
-
 ## Examples
 
 | Example | URL |
